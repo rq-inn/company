@@ -1,21 +1,21 @@
 {
   "name": "RQinn LLC",
   "short_name": "RQinn",
-  "description": "Official website of RQinn LLC.",
-  "start_url": "./index.html?v=20260526-4",
+  "description": "Official website of RQinn LLC, featuring company information, business activities, banking information, and contact details.",
+  "start_url": "./index.html?v=20260708-1",
   "scope": "./",
   "display": "standalone",
   "background_color": "#efe6d6",
   "theme_color": "#566b2f",
   "icons": [
     {
-      "src": "RQinn_Log_color.png?v=20260526-4",
+      "src": "RQinn_Log_color.png?v=20260708-1",
       "sizes": "4096x4096",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "RQinn_Log_mono.png?v=20260526-4",
+      "src": "RQinn_Log_mono.png?v=20260708-1",
       "sizes": "4096x4096",
       "type": "image/png",
       "purpose": "maskable"
