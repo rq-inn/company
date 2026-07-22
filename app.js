@@ -1,4 +1,4 @@
-const CACHE_VERSION = "20260708-1";
+const CACHE_VERSION = "20260722-2";
 const DEFAULT_LANG = "ja";
 const LOGO_PATH = `RQinn_Log_color.png?v=${CACHE_VERSION}`;
 const LANGUAGE_STORAGE_KEY = "rqinn-language";
@@ -33,6 +33,8 @@ const translations = {
     fieldOffice: "本社",
     valueOffice: "〒981-3117 宮城県仙台市泉区市名坂字野蔵1-6",
     fieldCorporateNumber: "法人番号",
+    fieldInvoice: "インボイス",
+    valueInvoice: "T5370003007612",
     fieldBanks: "取引銀行",
     valueBanks: "三井住友銀行 / GMOあおぞらネット銀行",
     businessTitle: "主な事業",
@@ -74,6 +76,8 @@ const translations = {
     fieldOffice: "Head Office",
     valueOffice: "1-6 Nozo, Aza, Ichinazaka, Izumi-ku, Sendai, Miyagi 981-3117, Japan",
     fieldCorporateNumber: "Corporate Number",
+    fieldInvoice: "Invoice Registration Number",
+    valueInvoice: "T5370003007612",
     fieldBanks: "Banks",
     valueBanks: "Sumitomo Mitsui Banking Corporation / GMO Aozora Net Bank",
     businessTitle: "Main Business",
