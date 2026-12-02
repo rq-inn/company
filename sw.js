@@ -1,16 +1,15 @@
-const CACHE_VERSION = "20260722-2";
-const STATIC_CACHE = `rqinn-static-${CACHE_VERSION}`;
-const RUNTIME_CACHE = `rqinn-runtime-${CACHE_VERSION}`;
+const CACHE_VERSION = "20261202-2";
+const STATIC_CACHE = `cocoro-static-${CACHE_VERSION}`;
+const RUNTIME_CACHE = `cocoro-runtime-${CACHE_VERSION}`;
 const VERSIONED_ASSET_PATTERN = /[?&]v=/;
 const PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./index.html?v=20260722-2",
-  "./style.css?v=20260722-2",
-  "./app.js?v=20260722-2",
-  "./manifest.webmanifest?v=20260722-2",
-  "./RQinn_Log_color.png?v=20260722-2",
-  "./RQinn_Log_mono.png?v=20260722-2",
+  "./index.html?v=20261202-2",
+  "./style.css?v=20261202-2",
+  "./app.js?v=20261202-2",
+  "./manifest.webmanifest?v=20261202-2",
+  "./COCORO_Logo_Collar_PNG.png?v=20261202-2",
   "./google32adbeb6748f4a9b.html"
 ];
 
@@ -78,7 +77,7 @@ self.addEventListener("fetch", (event) => {
         .then((response) => updateRuntimeCache("./index.html", response))
         .catch(async () => {
           const cached = await caches.match("./index.html");
-          return cached || caches.match("./index.html?v=20260722-2");
+          return cached || caches.match("./index.html?v=20261202-2");
         })
     );
     return;

@@ -1,12 +1,12 @@
-const CACHE_VERSION = "20260722-2";
+const CACHE_VERSION = "20261202-2";
 const DEFAULT_LANG = "ja";
-const LOGO_PATH = `RQinn_Log_color.png?v=${CACHE_VERSION}`;
+const LOGO_PATH = `COCORO_Logo_Collar_PNG.png?v=${CACHE_VERSION}`;
 const LANGUAGE_STORAGE_KEY = "rqinn-language";
 
 const translations = {
   ja: {
-    pageTitle: "RQinn合同会社 | Official Website",
-    metaDescription: "RQinn合同会社の公式サイト。会社概要、主な事業、取引銀行、連絡先を掲載しています。",
+    pageTitle: "COCORO合同会社 | Official Website",
+    metaDescription: "COCORO合同会社の公式サイト。会社概要、主な事業、取引銀行、連絡先を掲載しています。",
     navAbout: "会社概要",
     navBusiness: "事業内容",
     navContact: "連絡先",
@@ -14,15 +14,15 @@ const translations = {
     languageOptionJa: "日本語",
     languageOptionEn: "English",
     heroTitle: "「創遊」の精神で、<br>楽しさをクリエイトする。",
-    heroLead: "RQinnは「創遊」の精神で、楽しさをクリエイトする会社です。",
+    heroLead: "COCOROは「創遊」の精神で、楽しさをクリエイトする会社です。",
     heroButton: "会社概要を見る",
-    heroCardTitle: "RQinn合同会社",
+    heroCardTitle: "COCORO合同会社",
     heroCardText: "Creating delight through play.",
     aboutTitle: "会社概要",
-    aboutMessageTitle: "RQinnについて",
-    aboutMessageBody: "RQinnは「創遊」の精神を大切にしながら、遊びの魅力をかたちにしていく会社です。海外アナログゲームの翻訳を軸に、関連する物品や玩具、サービスの提供を通じて新しい楽しさを届けます。",
+    aboutMessageTitle: "COCOROについて",
+    aboutMessageBody: "COCOROは「創遊」の精神を大切にしながら、遊びの魅力をかたちにしていく会社です。海外アナログゲームの翻訳を軸に、関連する物品や玩具、サービスの提供を通じて新しい楽しさを届けます。",
     fieldCompanyName: "商号",
-    valueCompanyName: "ＲＱｉｎｎ合同会社",
+    valueCompanyName: "COCORO合同会社",
     fieldEnglishName: "英語表記",
     fieldFounded: "設立日",
     valueFounded: "令和8年5月20日",
@@ -48,8 +48,8 @@ const translations = {
     contactBody: "お問い合わせはメールにてお願いいたします。"
   },
   en: {
-    pageTitle: "RQinn LLC | Official Website",
-    metaDescription: "Official website of RQinn LLC, featuring company information, business activities, banking information, and contact details.",
+    pageTitle: "COCORO LLC | Official Website",
+    metaDescription: "Official website of COCORO LLC, featuring company information, business activities, banking information, and contact details.",
     navAbout: "Company",
     navBusiness: "Business",
     navContact: "Contact",
@@ -57,15 +57,15 @@ const translations = {
     languageOptionJa: "Japanese",
     languageOptionEn: "English",
     heroTitle: "Creating delight<br>through the spirit of play.",
-    heroLead: "RQinn is a company that creates delight through the spirit of creative play.",
+    heroLead: "COCORO is a company that creates delight through the spirit of creative play.",
     heroButton: "View Company Profile",
-    heroCardTitle: "RQinn LLC",
+    heroCardTitle: "COCORO LLC",
     heroCardText: "Creating delight through play.",
     aboutTitle: "Company Profile",
-    aboutMessageTitle: "About RQinn",
-    aboutMessageBody: "RQinn values the spirit of creative play. Centered on translating overseas analog games, we deliver new enjoyment through related goods, toys, and services.",
+    aboutMessageTitle: "About COCORO",
+    aboutMessageBody: "COCORO values the spirit of creative play. Centered on translating overseas analog games, we deliver new enjoyment through related goods, toys, and services.",
     fieldCompanyName: "Company Name",
-    valueCompanyName: "RQinn LLC",
+    valueCompanyName: "COCORO LLC",
     fieldEnglishName: "English Name",
     fieldFounded: "Founded",
     valueFounded: "May 20, 2026",

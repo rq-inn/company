@@ -1,24 +1,18 @@
 {
-  "name": "RQinn LLC",
-  "short_name": "RQinn",
-  "description": "Official website of RQinn LLC, featuring company information, business activities, banking information, and contact details.",
-  "start_url": "./index.html?v=20260722-2",
+  "name": "COCORO LLC",
+  "short_name": "COCORO",
+  "description": "Official website of COCORO LLC, featuring company information, business activities, banking information, and contact details.",
+  "start_url": "./index.html?v=20261202-2",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#efe6d6",
-  "theme_color": "#566b2f",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "RQinn_Log_color.png?v=20260722-2",
-      "sizes": "4096x4096",
+      "src": "COCORO_Logo_Collar_PNG.png?v=20261202-2",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "RQinn_Log_mono.png?v=20260722-2",
-      "sizes": "4096x4096",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ]
 }
